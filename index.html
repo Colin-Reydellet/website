@@ -28,6 +28,30 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/style.css">
+
+  <!-- Listes des domaines d'intervention : un élément par ligne, précédé d'un point médian doré -->
+  <style>
+    .domain-list {
+      list-style: none;      /* supprime les puces standard */
+      padding-left: 0;
+      margin-bottom: 0;
+    }
+    .domain-list li {
+      position: relative;
+      padding-left: 1rem;    /* place réservée au point */
+      margin-bottom: .35rem; /* petit espace entre deux lignes */
+    }
+    .domain-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: .68em;            /* hauteur du point : à mi-hauteur des lettres */
+      width: 5px;            /* taille du point */
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold, #FFBE58);  /* même jaune que le bouton « Prendre contact » */
+    }
+  </style>
 </head>
 
 <body id="page-top" data-spy="scroll" data-target="#mainNav" data-offset="90">
@@ -192,24 +216,24 @@
           <div class="domain-card">
             <span class="domain-icon"><i class="fas fa-balance-scale"></i></span>
             <h3 class="domain-title">Contentieux inter-entreprises</h3>
-            <p class="domain-text">
-              > Contentieux fournisseurs
-              > Contentieux clients
-              > Concurrence déloyale
-              > Parasitisme
-              > Dénigrement
-              > Débauchage
-              > Contrefaçon
-              > Rupture brutale des relations commerciales établies
-              > Rupture du contrat
-              > Inexécutions contractuelles
-              > Rupture de pourparlers
-              > Distribution
-              > Sous-traitance
-              > Agence commerciale
-              > Baux commerciaux
-              > Recouvrement de créances
-            </p>
+            <ul class="domain-text domain-list">
+              <li>Contentieux fournisseurs</li>
+              <li>Contentieux clients</li>
+              <li>Concurrence déloyale</li>
+              <li>Parasitisme</li>
+              <li>Dénigrement</li>
+              <li>Débauchage</li>
+              <li>Contrefaçon</li>
+              <li>Rupture brutale des relations commerciales établies</li>
+              <li>Rupture du contrat</li>
+              <li>Inexécutions contractuelles</li>
+              <li>Rupture de pourparlers</li>
+              <li>Distribution</li>
+              <li>Sous-traitance</li>
+              <li>Agence commerciale</li>
+              <li>Baux commerciaux</li>
+              <li>Recouvrement de créances</li>
+            </ul>
           </div>
         </div>
 
@@ -217,20 +241,20 @@
           <div class="domain-card">
             <span class="domain-icon"><i class="fas fa-users"></i></span>
             <h3 class="domain-title">Contentieux intra-entreprise</h3>
-            <p class="domain-text">
-              > Contentieux entre associés et/ou entre dirigeants
-              > Contentieux haut de bilan
-              > Abus de majorité ou de minorité
-              > Exclusion d'un associé
-              > Mise en œuvre du droit de retrait
-              > Exécution du pacte d'associés
-              > Responsabilité ou révocation du dirigeant
-              > Litiges sur cession de fonds ou de parts sociales
-              > Mise en œuvre de la garantie de passif
-              > Expertise de gestion
-              > Vie sociale et gouvernance
-              > Dissolution pour mésentente
-            </p>
+            <ul class="domain-text domain-list">
+              <li>Contentieux entre associés et/ou entre dirigeants</li>
+              <li>Contentieux haut de bilan</li>
+              <li>Abus de majorité ou de minorité</li>
+              <li>Exclusion d'un associé</li>
+              <li>Mise en œuvre du droit de retrait</li>
+              <li>Exécution du pacte d'associés</li>
+              <li>Responsabilité ou révocation du dirigeant</li>
+              <li>Litiges sur cession de fonds ou de parts sociales</li>
+              <li>Mise en œuvre de la garantie de passif</li>
+              <li>Expertise de gestion</li>
+              <li>Vie sociale et gouvernance</li>
+              <li>Dissolution pour mésentente</li>
+            </ul>
           </div>
         </div>
 
@@ -238,14 +262,14 @@
           <div class="domain-card">
             <span class="domain-icon"><i class="fas fa-globe-europe"></i></span>
             <h3 class="domain-title">Droit international privé</h3>
-            <p class="domain-text">
-              > Litiges internationaux
-              > Compétence internationale des juridictions françaises
-              > Loi applicable aux actions en responsabilité
-              > Contrats internationaux
-              > Reconnaissance, exequatur et exécution des jugements étrangers en France
-              > Procédures de saisies à l'étranger
-            </p>
+            <ul class="domain-text domain-list">
+              <li>Litiges internationaux</li>
+              <li>Compétence internationale des juridictions françaises</li>
+              <li>Loi applicable aux actions en responsabilité</li>
+              <li>Contrats internationaux</li>
+              <li>Reconnaissance, exequatur et exécution des jugements étrangers en France</li>
+              <li>Procédures de saisies à l'étranger</li>
+            </ul>
           </div>
         </div>
 
@@ -253,16 +277,16 @@
           <div class="domain-card">
             <span class="domain-icon"><i class="fas fa-gavel"></i></span>
             <h3 class="domain-title">Arbitrage</h3>
-            <p class="domain-text">
-              > Arbitrages institutionnels et arbitrages ad hoc
-              > Rédaction des clauses d'arbitrage
-              > Élaboration des compromis
-              > Constitution du tribunal arbitral
-              > Saisine du juge d'appui
-              > Procédure arbitrale
-              > Exequatur et exécution des sentences arbitrales
-              > Voies de recours contre les sentences arbitrales
-            </p>
+            <ul class="domain-text domain-list">
+              <li>Arbitrages institutionnels et arbitrages ad hoc</li>
+              <li>Rédaction des clauses d'arbitrage</li>
+              <li>Élaboration des compromis</li>
+              <li>Constitution du tribunal arbitral</li>
+              <li>Saisine du juge d'appui</li>
+              <li>Procédure arbitrale</li>
+              <li>Exequatur et exécution des sentences arbitrales</li>
+              <li>Voies de recours contre les sentences arbitrales</li>
+            </ul>
           </div>
         </div>
 
